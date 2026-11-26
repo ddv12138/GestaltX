@@ -62,6 +62,7 @@
   "Enable": "有効化",
   "Disable": "無効化",
   "Disable (Restore Original)": "無効化（変更した値を元に戻す）",
+  "Set Restricted State": "制限状態に設定",
   "Remove Added Fields": "追加フィールドを削除",
   "Disabling restores the recorded original values. Use Remove Added Fields only for fields you know were originally absent.": "無効化すると記録済みの元の値に戻ります。「追加フィールドを削除」は、元から存在しなかったと確認できるフィールドにのみ使用してください。",
   "Original values could not be read. No system changes were made.": "元の値を読み取れませんでした。システムは変更されていません。",

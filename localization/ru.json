@@ -276,6 +276,7 @@
   "* If you previously changed Sales Region, restore your device's original sales region and apply it first.": "* Если вы ранее меняли регион продажи, сначала верните исходный регион продажи устройства и примените изменения.",
   "Changing the sales-region suffix may cause verification tools to report a mismatch with factory information.": "Изменение суффикса региона продажи может вызвать предупреждение о несовпадении с заводскими данными в программах проверки.",
   "Disable (Restore Original)": "Отключить (вернуть исходные значения)",
+  "Set Restricted State": "Установить ограниченный режим",
   "Remove Added Fields": "Удалить добавленные поля",
   "Disabling restores the recorded original values. Use Remove Added Fields only for fields you know were originally absent.": "При отключении восстанавливаются записанные исходные значения. Удаляйте добавленные поля только если уверены, что изначально их не было.",
   "Original values could not be read. No system changes were made.": "Не удалось прочитать исходные значения. Системные файлы не изменены.",

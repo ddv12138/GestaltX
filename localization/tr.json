@@ -121,6 +121,7 @@
   "Enable": "Etkinleştir",
   "Disable": "Devre Dışı Bırak",
   "Disable (Restore Original)": "Devre Dışı Bırak (Özgünü Geri Yükle)",
+  "Set Restricted State": "Kısıtlı duruma ayarla",
   "Remove Added Fields": "Eklenen Alanları Kaldır",
   "Disabling restores the recorded original values. Use Remove Added Fields only for fields you know were originally absent.": "Devre dışı bırakmak kaydedilen özgün değerleri geri yükler. Eklenen Alanları Kaldır'ı yalnızca baştan yok olduğunu bildiğiniz alanlar için kullanın.",
   "Original values could not be read. No system changes were made.": "Özgün değerler okunamadı. Sistemde hiçbir değişiklik yapılmadı.",

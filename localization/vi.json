@@ -276,6 +276,7 @@
   "* If you previously changed Sales Region, restore your device's original sales region and apply it first.": "* Nếu trước đây bạn đã đổi khu vực bán hàng, hãy khôi phục khu vực bán hàng ban đầu của thiết bị và áp dụng trước.",
   "Changing the sales-region suffix may cause verification tools to report a mismatch with factory information.": "Thay đổi hậu tố khu vực bán hàng có thể khiến công cụ kiểm tra báo không khớp với thông tin xuất xưởng.",
   "Disable (Restore Original)": "Tắt (khôi phục giá trị gốc)",
+  "Set Restricted State": "Đặt trạng thái hạn chế",
   "Remove Added Fields": "Xóa các trường đã thêm",
   "Disabling restores the recorded original values. Use Remove Added Fields only for fields you know were originally absent.": "Tắt sẽ khôi phục các giá trị gốc đã ghi lại. Chỉ dùng Xóa các trường đã thêm cho những trường mà bạn biết ban đầu không tồn tại.",
   "Original values could not be read. No system changes were made.": "Không thể đọc bản ghi giá trị gốc. Chưa thay đổi tệp hệ thống.",

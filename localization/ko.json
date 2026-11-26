@@ -276,6 +276,7 @@
   "* If you previously changed Sales Region, restore your device's original sales region and apply it first.": "* 과거에 판매 지역 설정을 변경한 적이 있다면, 기능을 적용하기 전에 기기의 원래 판매 지역으로 복원하는 과정을 먼저 거치십시오.",
   "Changing the sales-region suffix may cause verification tools to report a mismatch with factory information.": "판매 지역 접미사를 변경하면 기기 검증 도구에서 공장 출고 정보와 일치하지 않는다는 경고가 표시될 수 있습니다.",
   "Disable (Restore Original)": "비활성화 (원본으로 복원)",
+  "Set Restricted State": "제한 상태로 설정",
   "Remove Added Fields": "추가된 필드 제거",
   "Disabling restores the recorded original values. Use Remove Added Fields only for fields you know were originally absent.": "비활성화를 선택하면 수정 전 기록된 원본 값으로 복원됩니다. '추가된 필드 제거' 옵션은 해당 필드가 본래 시스템에 존재하지 않았음을 확실히 아는 경우에만 사용하십시오.",
   "Original values could not be read. No system changes were made.": "보관된 원본 값을 읽어오는 데 실패했습니다. 안전을 위해 시스템 파일은 전혀 변경되지 않았습니다.",

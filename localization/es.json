@@ -62,6 +62,7 @@
   "Enable": "Activar",
   "Disable": "Desactivar",
   "Disable (Restore Original)": "Desactivar (restaurar original)",
+  "Set Restricted State": "Establecer estado restringido",
   "Remove Added Fields": "Eliminar campos agregados",
   "Disabling restores the recorded original values. Use Remove Added Fields only for fields you know were originally absent.": "Desactivar restaura los valores originales registrados. Usa 'Eliminar campos agregados' solo para campos que sepas que originalmente no existían.",
   "Original values could not be read. No system changes were made.": "No se pudieron leer los valores originales. No se realizaron cambios en el sistema.",

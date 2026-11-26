@@ -276,6 +276,7 @@
   "* If you previously changed Sales Region, restore your device's original sales region and apply it first.": "* اگر قبلاً منطقهٔ فروش را تغییر داده‌اید، ابتدا منطقهٔ فروش اصلی دستگاه را بازگردانید و تغییر را اعمال کنید.",
   "Changing the sales-region suffix may cause verification tools to report a mismatch with factory information.": "تغییر پسوند منطقهٔ فروش ممکن است باعث شود ابزارهای بررسی، عدم تطابق با اطلاعات کارخانه را گزارش کنند.",
   "Disable (Restore Original)": "غیرفعال (بازگردانی مقادیر اصلی)",
+  "Set Restricted State": "تنظیم حالت محدود",
   "Remove Added Fields": "حذف فیلدهای افزوده‌شده",
   "Disabling restores the recorded original values. Use Remove Added Fields only for fields you know were originally absent.": "غیرفعال‌سازی مقادیر اصلی ثبت‌شده را بازمی‌گرداند. فقط فیلدهایی را حذف کنید که مطمئن هستید از ابتدا وجود نداشته‌اند.",
   "Original values could not be read. No system changes were made.": "مقادیر اصلی خوانده نشدند. فایل‌های سیستم تغییر نکرده‌اند.",

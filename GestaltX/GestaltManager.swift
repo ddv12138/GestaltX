@@ -150,6 +150,7 @@ final class GestaltManager: ObservableObject {
             switch choice {
             case .keep: flags = try DeviceCacheOptions.flags(in: snapshot.document)
             case .enable: flags = .enabled
+            case .restrict: flags = .restricted
             case .restoreOriginal: flags = try snapshot.originalCachedOptionFlags()
             }
             try document.setCacheOptions(flags)

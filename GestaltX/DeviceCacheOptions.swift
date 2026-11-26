@@ -3,13 +3,14 @@
 import Foundation
 
 enum CacheOptionChoice: Int, CaseIterable, Identifiable {
-    case keep, enable, restoreOriginal
+    case keep, enable, restoreOriginal, restrict
     var id: Int { rawValue }
     var title: LocalizedStringResource {
         switch self {
         case .keep: "Keep Current"
         case .enable: "Enable"
         case .restoreOriginal: "Disable (Restore Original)"
+        case .restrict: "Set Restricted State"
         }
     }
 }

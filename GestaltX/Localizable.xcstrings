@@ -8541,6 +8541,22 @@
         }
       }
     },
+    "Set Restricted State": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set Restricted State"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设为限制状态"
+          }
+        }
+      }
+    },
     "Disable (Restore Original)": {
       "localizations": {
         "en": {
